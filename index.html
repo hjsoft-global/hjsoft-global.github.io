@@ -51,7 +51,8 @@ a:focus-visible { outline: 3px solid #f0a43a; outline-offset: 3px; border-radius
 main section { padding-block: 64px; border-bottom: 1px solid var(--line); }
 .shots { display: flex; justify-content: flex-end; gap: 20px; }
 .shots img { height: 500px; width: auto; border-radius: 16px; display: block; }
-dl { display: grid; grid-template-columns: 9em 1fr; margin: 20px 0 0; }
+.links { display: flex; flex-wrap: wrap; gap: 2px 22px; }
+dl { display: grid; grid-template-columns: 10em 1fr; margin: 20px 0 0; }
 dt, dd { margin: 0; padding: 12px 0; border-top: 1px solid var(--line); }
 dt { color: var(--dim); }
 footer { padding-block: 28px; color: var(--dim); font-size: 15px; }
@@ -68,7 +69,8 @@ footer { padding-block: 28px; color: var(--dim); font-size: 15px; }
   .shots img { height: auto; width: 100%; min-width: 0; }
   .shots { align-items: flex-start; }
   .shots > img { flex: 1 1 0; }
-  dl { grid-template-columns: 6.5em 1fr; }
+  dl { grid-template-columns: 8.6em 1fr; font-size: 15px; }
+  .links { flex-direction: column; }
 }
 </style>
 </head>
@@ -121,7 +123,7 @@ footer { padding-block: 28px; color: var(--dim); font-size: 15px; }
       <dt>하는 일</dt><dd>모바일 게임 개발</dd>
       <dt>지원 언어</dt><dd>세 게임 모두 한국어, 영어, 일본어, 중국어</dd>
       <dt>이메일</dt><dd><a href="mailto:hjsoft.global@gmail.com">hjsoft.global@gmail.com</a></dd>
-      <dt>개인정보<br>처리방침</dt><dd><a href="https://hjsoft-global.github.io/planet-module-privacy/">플래닛 모듈</a><br><a href="https://hjsoft-global.github.io/rebirth-desk-privacy/">환생 배정소</a></dd>
+      <dt>개인정보처리방침</dt><dd class="links"><a href="https://hjsoft-global.github.io/northern-expedition-privacy/">북벌</a><a href="https://hjsoft-global.github.io/planet-module-privacy/">플래닛 모듈</a><a href="https://hjsoft-global.github.io/rebirth-desk-privacy/">환생 배정소</a></dd>
     </dl>
   </div></section>
   <section id="en" lang="en"><div class="in">
@@ -133,7 +135,7 @@ footer { padding-block: 28px; color: var(--dim); font-size: 15px; }
     <dl>
       <dt>Company</dt><dd>HJSoft</dd>
       <dt>Email</dt><dd><a href="mailto:hjsoft.global@gmail.com">hjsoft.global@gmail.com</a></dd>
-      <dt>Privacy</dt><dd><a href="https://hjsoft-global.github.io/planet-module-privacy/#en">Planet Module</a><br><a href="https://hjsoft-global.github.io/rebirth-desk-privacy/">Rebirth Desk</a></dd>
+      <dt>Privacy policy</dt><dd class="links"><a href="https://hjsoft-global.github.io/northern-expedition-privacy/#en">Northern Expedition</a><a href="https://hjsoft-global.github.io/planet-module-privacy/#en">Planet Module</a><a href="https://hjsoft-global.github.io/rebirth-desk-privacy/">Rebirth Desk</a></dd>
     </dl>
   </div></section>
 </main>
